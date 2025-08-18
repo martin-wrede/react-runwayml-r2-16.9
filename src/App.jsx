@@ -151,13 +151,13 @@ export default function App() {
       <div style={radioGroupStyle}>
         <p style={{ marginTop: 0, fontWeight: 'bold' }}>Aspect Ratio:</p>
         <label style={radioLabelStyle}>
-          <input type="radio" value="1280:720" checked={ratio === '1280:720'} onChange={() => setRatio('1280:720')} /> Landscape (16:9)
+          <input type="radio" value="1280:720" checked={ratio === '1280:720'} onChange={() => setRatio('1280:720')} /> Landscape (16:9 / 1280:720)
         </label>
         <label style={radioLabelStyle}>
-          <input type="radio" value="720:1280" checked={ratio === '720:1280'} onChange={() => setRatio('720:1280')} /> Portrait (9:16)
+          <input type="radio" value="720:1280" checked={ratio === '720:1280'} onChange={() => setRatio(('1280:720')')} /> Portrait (9:16 / 720:1280)
         </label>
       </div>
-      {/* --- END OF CHANGES --- */}
+      {/* --- END OF CHANGES --- */
 
       <div style={{ marginBottom: '20px' }}>
         <label style={{ display: 'block', marginBottom: '5px' }}>Source Image:</label>
